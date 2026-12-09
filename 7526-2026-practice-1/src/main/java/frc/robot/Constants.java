@@ -13,7 +13,13 @@ package frc.robot;
  * constants are needed, to reduce verbosity.
  */
 public final class Constants {
-  public static class OperatorConstants {
-    public static final int kDriverControllerPort = 0;
+  public static class DriverConstants{
+    public static final double kIntakeMotor1maxspeed = 0.7;
+    public static final double kIntakeMotor2maxspeed = 0.7;
+    public static final double kIntakeMotor3maxspeed = 0.7;
+    public static final int kShooterMotor1maxspeed = 1;
+    public static final int kShooterMotor2maxspeed = 1;
+    public static final int kClimberMotor1maxspeed = 1;
+    public static final double kRounderMotor1maxspeed = 0.3;
   }
 }
