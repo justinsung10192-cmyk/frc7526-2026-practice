@@ -14,6 +14,32 @@ package frc.robot;
  */
 public final class Constants {
   public static class OperatorConstants {
-    public static final int kDriverControllerPort = 0;
   }
+    public static class Driveconstants {
+       public static final int kLeftMotor1Port = 1;
+       public static final int kLeftMotor2Port = 2;
+       public static final int kRightMotor1Port = 3;
+       public static final int kRightMotor2Port = 4;
+        
+      public static final double kTrackwidthMeters = 0.69;
+      public static final double kWheelDiameterMeters = 0.15; 
+     
+   
+    }
+     public class Intake{
+         public static final double kIntakeMotor1Port = 0.7;
+         public static final double kIntakeMotor2Port = 0.7;
+         public static final double kIntakeMotor3Port = 0.7;
+    }
+    public class Shooter{
+      public static final int kShooterMotor1Port = 1;
+      public static final int kShooterMotor2Port = 1;
+    }   
+    public class Climber{
+      public static final int kClimberMotor1Port = 1;
+    }
+    public class Rounder{
+      public static final double kRounderMotor1Port = 0.3;
+    }
+  
 }
