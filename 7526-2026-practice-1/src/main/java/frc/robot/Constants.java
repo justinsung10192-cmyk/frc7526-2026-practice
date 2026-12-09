@@ -16,31 +16,37 @@ public final class Constants {
   public static class OperatorConstants {
     public static final int kDriverControllerPort = 0;
   }
-  public static class DriveConstants {
-    public static class OperatorConstants {
-      public static final int kLeftMotor1Port=1;
-      public static final int kLeftMotor2Port=2;
-      public static final int kRightMotor1Port=3;
-      public static final int kRightMotor2Port=4;
+  public static class DriveConstants{
+    public static final int kLeftMotor1Port=1;
+    public static final int kLeftMotor2Port=2;    
+    public static final int kRightMotor3Port=3;
+    public static final int kRightMotor4Port=4;    
+    
+    public static final double kTrackWidthMeters=0.69;
+    public static final double kWheelDiameterMeters=0.15;
+  }
+  public static class IntakeContants{
+    public static final int kIntakeMotor5Port=5;    
+    public static final int kIntakeMotor6Port=6;
+    public static final int kIntakeMotor7Port=7;
 
-      public static final double kTrackwidthMeters=0.69;
-      public static final double kWheelDiameterMeters=0.15;
-  
-      public static final int kIntakeMotor1Port=5;
-      public static final int kIntakeMotor2Port=6;
-      public static final int kIntakeMotor3Port=7;
-      public static final double kIntakeMaxSpeed=0.7;
+    public static final double kIntakeMaxSpeed=0.7;
+  }
+  public static class ShooterContants{
+    public static final int kShooterLeftMotor8Port=8;    
+    public static final int kShooterRightMotor9Port=9;
 
-      public static final int kShooterMotor1Port=8;
-      public static final int kShooterMotor2Port=9;
-      public static final double kShooterMaxSpeed=1;
+    public static final int kShooterMaxSpeed=1;
+  }
+  public static class ClimberContants{
+    public static final int kClimberMotor10Port=10;   
 
-      public static final int kClimberMotor1Port=10;
-      public static final double kClimberMaxSpeed=1;
+    public static final int kClimberMaxSpeed=1;
+  }
+  public static class RounderContants{
+    public static final int kRounderMotor11Port=11;
 
-      public static final int kRounderMotor1Port=11;
-      public static final double kRounderMaxSpeed=0.3;
-    }
+    public static final double kRounderMaxSpeed=0.3;
   }
 }
 
